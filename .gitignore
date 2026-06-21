@@ -1,0 +1,22 @@
+# deps
+node_modules/
+
+# secrets & local config (credentials live in env vars, never committed)
+.env
+.env.*
+config/voice.json
+config/*.local.json
+
+# macOS junk
+.DS_Store
+**/.DS_Store
+
+# work artifacts & renders
+work/
+out/
+renders/
+*.mp4
+*.wav
+*.mp3
+*.m4a
+*.log

@@ -1,0 +1,21 @@
+{
+  "name": "knowledge-video-remotion",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Remotion rendering engine for the knowledge-video skill (16:9 explainer videos).",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts",
+    "still": "remotion still src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.470",
+    "@types/react": "^19.2.15",
+    "@types/react-dom": "^19.2.3",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6",
+    "remotion": "^4.0.470",
+    "typescript": "^6.0.3"
+  }
+}
